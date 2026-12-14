@@ -1433,8 +1433,6 @@ int main() {
 }
 ```
 ### Output Unguided 1 :
-
-##### Output 1
 ![Screenshot Output Unguided 1_1](https://github.com/faliyaa/Laporan-Praktikum-Mata-Kuliah-Struktur-Data/blob/main/modul-13/output/Output-Unguided-1.png)
 
 Pada soal pertama ini, saya mengimplementasikan seluruh fungsi dan prosedur dari `multilist.h` ke dalam `multilist.cpp` menggunakan konsep Doubly Linked List untuk list induk dan list anak. Di `main.cpp`, program menguji pembuatan list, penambahan induk dan anak (`insertFirst`, `insertLast`, `insertAfter`), pencarian elemen induk maupun anak, penghapusan elemen anak dan induk tertentu (`delPAnak`, `delP`), hingga penghapusan seluruh isi list dengan `delAll`.
@@ -1687,8 +1685,6 @@ int main() {
 }
 ```
 ### Output Unguided 2 :
-
-##### Output 1
 ![Screenshot Output Unguided 2_1](https://github.com/faliyaa/Laporan-Praktikum-Mata-Kuliah-Struktur-Data/blob/main/modul-13/output/Output-Unguided-2.png)
 
 Pada soal kedua ini, saya membuat ADT Circular Singly Linked List untuk menyimpan data mahasiswa (nama, NIM, jenis kelamin, dan IPK). Penelusuran elemen di `findElm` dan `printInfo` menggunakan perulangan `do-while` yang berhenti saat pointer kembali ke `L.first`. Di `main.cpp`, seluruh data mahasiswa dimasukkan menggunakan kombinasi `insertFirst`, `insertLast`, `findElm`, dan `insertAfter` sehingga menghasilkan urutan NIM dari `01` hingga `08`.
