@@ -723,7 +723,7 @@ int main() {
 ```
 
 ### Output Unguided 1 :
-![Screenshot Output Unguided 1_1]()
+![Screenshot Output Unguided 1_1](https://github.com/faliyaa/Laporan-Praktikum-Mata-Kuliah-Struktur-Data/blob/main/modul-10/output/Output-Unguided-1.png)
 
 Pada Unguided 1 ini kita membangun ADT Binary Search Tree dari awal sesuai spesifikasi soal. Di file `bstree.h`, setiap simpul didefinisikan menggunakan `struct Node` dengan atribut `info` bertipe `infotype` (`int`) serta dua pointer `left` dan `right`. Di dalam `bstree.cpp`, fungsi `alokasi` bertugas memesan memori node baru dan mengatur kedua pointer anaknya ke `Nil`. Saat `insertNode` dipanggil di `main.cpp`, perhatikan bahwa angka `6` dimasukkan dua kali, namun karena kondisi percabangan hanya mengecek `x < root->info` dan `x > root->info`, data duplikat otomatis diabaikan sehingga tidak ada nilai ganda di dalam BST. Ketika `printInorder` dijalankan (kiri - tengah - kanan), program mencetak deretan angka `1 - 2 - 3 - 4 - 5 - 6 - 7 -` secara terurut naik.
 
@@ -864,7 +864,7 @@ int main() {
 ```
 
 ### Output Unguided 2 :
-![Screenshot Output Unguided 2_1]()
+![Screenshot Output Unguided 2_1](https://github.com/faliyaa/Laporan-Praktikum-Mata-Kuliah-Struktur-Data/blob/main/modul-10/output/Output-Unguided-2.png)
 
 Pada Unguided 2 kita menambahkan tiga fungsi rekursif ke dalam ADT BST sebelumnya. Fungsi `hitungJumlahNode` bekerja dengan cara menghitung `1` untuk simpul yang sedang aktif lalu menjumlahkannya dengan total simpul di cabang kiri dan kanan, sehingga dari data input `1` sampai `7` diperoleh jumlah node sebanyak `7`. Fungsi `hitungTotalInfo` memakai pola rekursif yang mirip, bedanya nilai yang dijumlahkan adalah `root->info` dari setiap node sehingga menghasilkan total `28` ($1+2+3+4+5+6+7$). Sementara itu, pada `hitungKedalaman`, parameter `start` dimulai dari `0` dan terus bertambah `+ 1` setiap kali turun satu tingkat ke anak kiri maupun kanan, lalu membandingkan cabang mana yang paling panjang. Karena urutan penyisipan dimulai dari `1` sebagai root hingga membentuk lintasan terpanjang `1 -> 2 -> 6 -> 4 -> 5` (atau `1 -> 2 -> 6 -> 4 -> 3`), kedalaman maksimal yang dihasilkan adalah `5`.
 
@@ -993,7 +993,7 @@ int main() {
 ```
 
 ### Output Unguided 3 :
-![Screenshot Output Unguided 3_1]()
+![Screenshot Output Unguided 3_1](https://github.com/faliyaa/Laporan-Praktikum-Mata-Kuliah-Struktur-Data/blob/main/modul-10/output/Output-Unguided-3.png)
 
 Untuk Unguided 3 ini kita membentuk pohon sesuai ilustrasi Gambar 10-18 di modul, di mana simpul `6` menjadi *root*, lalu memiliki anak kiri `4` (yang bercabang ke `2` dan `5`, dan `2` bercabang lagi ke `1` dan `3`) serta anak kanan `7`. Supaya bentuk pohonnya persis seperti gambar tersebut, urutan `insertNode` di `main.cpp` dimulai dari `6`, kemudian `4`, `7`, `2`, `5`, `1`, dan `3`. Di dalam `bstree.cpp` ditambahkan prosedur `printPreorder` yang mencetak simpul induk terlebih dahulu sebelum turun ke cabang kiri dan kanan (`6 - 4 - 2 - 1 - 3 - 5 - 7 -`), serta `printPostorder` yang menelusuri seluruh cabang kiri dan kanan hingga ke daun sebelum mencetak simpul induknya (`1 - 3 - 2 - 5 - 4 - 7 - 6 -`).
 
